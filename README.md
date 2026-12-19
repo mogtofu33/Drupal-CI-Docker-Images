@@ -1,5 +1,10 @@
 # Drupal CI Docker image for Gitlab CI
 
+> **This project is archived and no longer maintained.**  
+> No new images will be built. Existing tags stay on Docker Hub.  
+> For GitLab CI on a Drupal module, theme or project, use the Drupal.org
+> [GitLab Templates](https://project.pages.drupalcode.org/gitlab_templates/).
+
 ## Details
 
 [Drupal](https://www.drupal.org) ci image based on official [docker Drupal](https://github.com/docker-library/drupal)
